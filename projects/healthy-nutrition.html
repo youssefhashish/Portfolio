@@ -1,0 +1,117 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="description" content="Healthy Nutrition: A nutrition app that gives personalized guidance, plans meals and tracks diet across more than 1,000 foods.">
+<title>Healthy Nutrition · Youssef Abdelazeem</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500..800&family=Hanken+Grotesk:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap">
+<link rel="stylesheet" href="../style.css">
+</head>
+<body>
+
+<header class="bar">
+  <div class="wrap bar-in">
+    <a class="mark-logo" href="../index.html" aria-label="Youssef Abdelazeem, home">YA</a>
+    <nav aria-label="Site">
+      <a href="../index.html">Home</a>
+      <a href="../index.html#projects">Projects</a>
+      <a href="../index.html#contact">Contact</a>
+      <button class="theme-btn" id="theme-toggle" type="button">Dark mode</button>
+    </nav>
+  </div>
+  <span class="progress" aria-hidden="true"></span>
+</header>
+
+<main>
+  <div class="phero">
+    <div class="wrap phero-grid">
+      <div>
+        <a class="back" href="../index.html#projects"><span aria-hidden="true">←</span> All projects</a>
+        <p class="pkind">Nutrition and meal planning</p>
+        <h1 class="ptitle">Healthy Nutrition</h1>
+        <p class="lead">A nutrition app that gives personalized guidance, plans meals and tracks diet across more than 1,000 foods.</p>
+        <div class="cta">
+          <a class="btn primary" href="https://github.com/youssefhashish/HealthyNutrition" target="_blank" rel="noopener">View on GitHub</a>
+          <a class="btn" href="#screens">See screenshots</a>
+        </div>
+        <ul class="ptags"><li>Flutter</li><li>Dart</li><li>Clean Architecture</li><li>BLoC</li></ul>
+      </div>
+      <figure class="hero-shot mobile">
+        <div class="frame mobile"><img src="../images/healthy-nutrition/logo.webp" alt="Healthy Nutrition logo"></div>
+      </figure>
+    </div>
+  </div>
+
+  <section id="overview">
+    <div class="wrap">
+      <p class="eyebrow">Overview</p>
+      <h2 class="reveal">About the project</h2>
+      <div class="about reveal">
+        <div class="prose"><p>Healthy Nutrition helps users eat better with personalized guidance, meal planning and dietary tracking. It draws on a database of more than 1,000 foods, each with detailed nutritional data.</p><p>The app is built with Clean Architecture and BLoC state management, which keeps screens, business logic and data access separate. It adapts to phones and tablets, keeps working offline and watches the network connection so it can react when connectivity changes.</p></div>
+        <dl class="facts"><div><dt>Type</dt><dd>Mobile app</dd></div><div><dt>Built with</dt><dd>Flutter and Dart</dd></div><div><dt>Architecture</dt><dd>Clean Architecture with BLoC</dd></div><div><dt>Source code</dt><dd><a class="textlink" href="https://github.com/youssefhashish/HealthyNutrition" target="_blank" rel="noopener">github.com/youssefhashish/HealthyNutrition</a></dd></div></dl>
+      </div>
+    </div>
+  </section>
+
+  <section class="alt" id="features">
+    <div class="wrap">
+      <p class="eyebrow">Features</p>
+      <h2 class="reveal">What it does</h2>
+      <ul class="features"><li class="feat"><h3>Personalized guidance</h3><p>Guidance that adapts to the individual user.</p></li><li class="feat"><h3>Meal planning</h3><p>Plan meals ahead and keep to a daily structure.</p></li><li class="feat"><h3>Dietary tracking</h3><p>Track intake against 1,000+ foods with detailed nutritional data.</p></li><li class="feat"><h3>Secure authentication</h3><p>Sign-in with sensitive data kept in secure storage, including Google sign-in.</p></li><li class="feat"><h3>Offline support</h3><p>The app keeps working without a connection.</p></li><li class="feat"><h3>Connectivity monitoring</h3><p>Detects connection changes while the app is running.</p></li><li class="feat"><h3>Booking</h3><p>A booking flow built into the app.</p></li><li class="feat"><h3>PDF generation</h3><p>Create PDF documents from the app and print them.</p></li><li class="feat"><h3>Multi-language support</h3><p>Translation files for several languages, with Arabic text rendering.</p></li><li class="feat"><h3>Responsive layout</h3><p>The interface adapts to phones and tablets.</p></li></ul>
+    </div>
+  </section>
+
+  <section id="screens">
+    <div class="wrap">
+      <p class="eyebrow">Screenshots</p>
+      <h2 class="reveal">App screens</h2>
+      <div class="gallery mobile">
+        <figure class="shot">
+          <div class="frame mobile"><img src="../images/healthy-nutrition/homepage.webp" alt="Healthy Nutrition home screen" loading="lazy"></div>
+          <figcaption>Home screen</figcaption>
+        </figure>
+        <figure class="shot">
+          <div class="frame mobile"><img src="../images/healthy-nutrition/foodpage.webp" alt="Healthy Nutrition food details" loading="lazy"></div>
+          <figcaption>Food details</figcaption>
+        </figure>
+        <figure class="shot">
+          <div class="frame mobile"><img src="../images/healthy-nutrition/blogs%20page.webp" alt="Healthy Nutrition blogs" loading="lazy"></div>
+          <figcaption>Blogs</figcaption>
+        </figure>
+        <figure class="shot">
+          <div class="frame mobile"><img class="contain" src="../images/healthy-nutrition/countrypage.webp" alt="Healthy Nutrition country selection" loading="lazy"></div>
+          <figcaption>Country selection</figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <section class="alt" id="libraries">
+    <div class="wrap">
+      <p class="eyebrow">Under the hood</p>
+      <h2 class="reveal">Libraries used</h2>
+      <p class="intro">Packages listed in the project's <code>pubspec.yaml</code> on GitHub.</p>
+      <ul class="libs"><li><code>flutter_bloc</code><span>State management with BLoC</span></li><li><code>dio, http</code><span>Networking and API calls</span></li><li><code>easy_localization</code><span>Translations and language switching</span></li><li><code>connectivity_plus</code><span>Live connection status</span></li><li><code>flutter_secure_storage</code><span>Secure storage for sensitive data</span></li><li><code>google_sign_in</code><span>Sign in with Google</span></li><li><code>pdf, printing</code><span>Generate and print PDF files</span></li><li><code>shared_preferences</code><span>Local storage for settings</span></li><li><code>cached_network_image, shimmer</code><span>Image caching and loading placeholders</span></li><li><code>flutter_screenutil</code><span>Responsive sizing across screens</span></li><li><code>arabic_reshaper, bidi</code><span>Correct display of Arabic text</span></li><li><code>google_fonts</code><span>Custom fonts, including Cairo</span></li></ul>
+    </div>
+  </section>
+  <section class="band" id="more">
+    <div class="wrap">
+      <nav class="pager" aria-label="More projects">
+        <a class="pg prev" href="muhasabat-al-nafs.html"><span>Previous project</span><b>Muhasabat Al-Nafs</b></a>
+        <a class="pg next" href="sugariq.html"><span>Next project</span><b>SugarIQ</b></a>
+      </nav>
+      <div class="foot">
+        <span>Youssef Mohamed Abdelazeem</span>
+        <a href="../index.html#projects">All projects</a>
+      </div>
+    </div>
+  </section>
+</main>
+
+<script src="../script.js"></script>
+
+</body>
+</html>

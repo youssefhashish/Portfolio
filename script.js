@@ -66,7 +66,7 @@
   /* Phone tilts toward the pointer */
   var hero = document.getElementById('hero-grid');
   var stage = document.getElementById('stage');
-  if (window.matchMedia('(hover: hover)').matches) {
+  if (hero && stage && window.matchMedia('(hover: hover)').matches) {
     hero.addEventListener('pointermove', function (e) {
       var r = hero.getBoundingClientRect();
       var x = ((e.clientX - r.left) / r.width - 0.5) * 2;

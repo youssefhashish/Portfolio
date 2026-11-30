@@ -1,0 +1,117 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="description" content="Quizy: A quiz app that loads questions from an online API and times every answer.">
+<title>Quizy · Youssef Abdelazeem</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500..800&family=Hanken+Grotesk:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap">
+<link rel="stylesheet" href="../style.css">
+</head>
+<body>
+
+<header class="bar">
+  <div class="wrap bar-in">
+    <a class="mark-logo" href="../index.html" aria-label="Youssef Abdelazeem, home">YA</a>
+    <nav aria-label="Site">
+      <a href="../index.html">Home</a>
+      <a href="../index.html#projects">Projects</a>
+      <a href="../index.html#contact">Contact</a>
+      <button class="theme-btn" id="theme-toggle" type="button">Dark mode</button>
+    </nav>
+  </div>
+  <span class="progress" aria-hidden="true"></span>
+</header>
+
+<main>
+  <div class="phero">
+    <div class="wrap phero-grid">
+      <div>
+        <a class="back" href="../index.html#projects"><span aria-hidden="true">←</span> All projects</a>
+        <p class="pkind">Interactive quiz</p>
+        <h1 class="ptitle">Quizy</h1>
+        <p class="lead">A quiz app that loads questions from an online API and times every answer.</p>
+        <div class="cta">
+          <a class="btn primary" href="https://github.com/youssefhashish/Quiz" target="_blank" rel="noopener">View on GitHub</a>
+          <a class="btn" href="#screens">See screenshots</a>
+        </div>
+        <ul class="ptags"><li>Flutter</li><li>Dart</li><li>REST API</li><li>http</li></ul>
+      </div>
+      <figure class="hero-shot mobile">
+        <div class="frame mobile"><img src="../images/quizy/startpage.jpeg" alt="Quizy start screen"></div>
+      </figure>
+    </div>
+  </div>
+
+  <section id="overview">
+    <div class="wrap">
+      <p class="eyebrow">Overview</p>
+      <h2 class="reveal">About the project</h2>
+      <div class="about reveal">
+        <div class="prose"><p>Quizy loads its questions from an online API and shuffles the answer options, so each round feels different.</p><p>Every question is timed. The app tracks the score, shows a summary when the quiz ends and lets the player filter questions by category or topic. It is a compact project built with the http package and shared_preferences for local storage.</p></div>
+        <dl class="facts"><div><dt>Type</dt><dd>Mobile app</dd></div><div><dt>Built with</dt><dd>Flutter and Dart</dd></div><div><dt>Data source</dt><dd>Online questions API</dd></div><div><dt>Source code</dt><dd><a class="textlink" href="https://github.com/youssefhashish/Quiz" target="_blank" rel="noopener">github.com/youssefhashish/Quiz</a></dd></div></dl>
+      </div>
+    </div>
+  </section>
+
+  <section class="alt" id="features">
+    <div class="wrap">
+      <p class="eyebrow">Features</p>
+      <h2 class="reveal">What it does</h2>
+      <ul class="features"><li class="feat"><h3>Questions from an API</h3><p>Questions are fetched online instead of being hard-coded.</p></li><li class="feat"><h3>Randomized options</h3><p>Answer options are shuffled for each question.</p></li><li class="feat"><h3>Timed questions</h3><p>Each question has a countdown.</p></li><li class="feat"><h3>Score tracking</h3><p>The score updates as the player answers.</p></li><li class="feat"><h3>Result summary</h3><p>A summary screen when the quiz is finished.</p></li><li class="feat"><h3>Category and topic filters</h3><p>Choose which kind of questions to play.</p></li></ul>
+    </div>
+  </section>
+
+  <section id="screens">
+    <div class="wrap">
+      <p class="eyebrow">Screenshots</p>
+      <h2 class="reveal">App screens</h2>
+      <div class="gallery mobile">
+        <figure class="shot">
+          <div class="frame mobile"><img src="../images/quizy/selection%20page.jpeg" alt="Quizy quiz selection" loading="lazy"></div>
+          <figcaption>Quiz selection</figcaption>
+        </figure>
+        <figure class="shot">
+          <div class="frame mobile"><img src="../images/quizy/quiz1.jpeg" alt="Quizy quiz in progress" loading="lazy"></div>
+          <figcaption>Quiz in progress</figcaption>
+        </figure>
+        <figure class="shot">
+          <div class="frame mobile"><img src="../images/quizy/quiz%20time%20running%20out.jpeg" alt="Quizy quiz countdown" loading="lazy"></div>
+          <figcaption>Quiz countdown</figcaption>
+        </figure>
+        <figure class="shot">
+          <div class="frame mobile"><img src="../images/quizy/result.jpeg" alt="Quizy quiz results" loading="lazy"></div>
+          <figcaption>Quiz results</figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <section class="alt" id="libraries">
+    <div class="wrap">
+      <p class="eyebrow">Under the hood</p>
+      <h2 class="reveal">Libraries used</h2>
+      <p class="intro">Packages listed in the project's <code>pubspec.yaml</code> on GitHub.</p>
+      <ul class="libs"><li><code>http</code><span>Fetching questions from the API</span></li><li><code>html_unescape</code><span>Decoding HTML characters in question text</span></li><li><code>shared_preferences</code><span>Saving data on the device</span></li></ul>
+    </div>
+  </section>
+  <section class="band" id="more">
+    <div class="wrap">
+      <nav class="pager" aria-label="More projects">
+        <a class="pg prev" href="phonevision.html"><span>Previous project</span><b>PhoneVision</b></a>
+        <a class="pg next" href="muhasabat-al-nafs.html"><span>Next project</span><b>Muhasabat Al-Nafs</b></a>
+      </nav>
+      <div class="foot">
+        <span>Youssef Mohamed Abdelazeem</span>
+        <a href="../index.html#projects">All projects</a>
+      </div>
+    </div>
+  </section>
+</main>
+
+<script src="../script.js"></script>
+
+</body>
+</html>
