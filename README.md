@@ -2,7 +2,7 @@
 
 Personal portfolio of Youssef Mohamed Abdelazeem, a Flutter developer from Cairo, Egypt.
 
-Live site: https://YOUR-USERNAME.github.io
+Live site: https://portfolio-ymhashish.vercel.app 
 
 ## Built with
 
@@ -16,10 +16,7 @@ HTML, CSS and JavaScript.
 - `style.css`: design and animations
 - `script.js`: theme toggle, copy buttons and count-up numbers
 
-## Run locally
-
-Open `index.html` in your browser.
-
 ## Contact
 
 youssefmhashish@gmail.com
++201202985507
